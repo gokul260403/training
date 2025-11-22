@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #b1b7b1;
+    color: white;
+    padding: 10px 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 10px;
+    color: #333;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 100px 20px;
+    background-color: #f4f4f4;
+}
+
+.hero .profile-image {
+
+    max-width: 300px;
+    margin-right: 40px;
+}
+
+.hero .profile-image img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+.hero .about-me {
+    width: 700px;
+    padding: 20px;
+}
+
+
+.hero .about-me h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.hero .about-me p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero .about-me a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 25px;
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.hero .about-me a:hover {
+    background-color: #9b45a0;
+}
+
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero .profile-image {
+        margin: 0 0 20px 0;
+    }
+
+    .hero .about-me {
+        width: auto;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+}

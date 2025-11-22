@@ -1,0 +1,86 @@
+/* body{
+    margin: 0;
+    padding:0;
+    display:flex;
+    justify-content: center;
+    
+}
+.main{
+
+    border: 2px solid black;
+    padding: 50px 30px;
+    text-align: center;
+}
+.calculation{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}
+.display{
+     
+    align-items: center;
+}
+
+input{
+    display: block;
+    border: 2px solid black;
+    padding: 2px;
+    
+}
+
+ul{
+     list-style-type: none;
+} */
+
+
+
+
+
+
+
+body {
+  background: linear-gradient(135deg, #e0f7fa, #fff);
+  font-family: 'Poppins', sans-serif;
+ 
+}
+
+.card {
+  max-width: 800px;
+  margin: auto;
+}
+
+ 
+
+ 
+
+ 
+
+.expense-list ul {
+  padding: 0;
+}
+
+#ul li {
+  list-style: none;
+  padding: 10px 15px;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ 
+@media (max-width: 768px) {
+  h3 {
+    font-size: 1.5rem;
+  }
+  .card-body {
+    padding: 1.5rem;
+  }
+  #ul li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

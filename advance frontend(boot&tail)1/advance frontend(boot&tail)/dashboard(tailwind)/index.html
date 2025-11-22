@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+   
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+  
+  <nav class="bg-blue-600 text-white">
+    <div class="max-w-6xl mx-auto flex justify-between items-center px-4 py-3">
+      <h1 class="text-lg font-bold">Student Dashboard</h1>
+
+      
+      <button id="menu-btn" class="lg:hidden">
+        ☰
+      </button>
+
+      
+      <ul id="menu" class="hidden lg:flex space-x-6">
+        <li><a href="#" class="hover:text-yellow-300">Home</a></li>
+        <li><a href="#" class="hover:text-yellow-300">Classes</a></li>
+        <li><a href="#" class="hover:text-yellow-300">Level</a></li>
+      </ul>
+    </div>
+
+    
+    <div id="mobile-menu" class="hidden bg-blue-700 lg:hidden">
+      <ul class="flex flex-col px-4 py-2 space-y-2">
+        <li><a href="#" class="block hover:text-yellow-300">Home</a></li>
+        <li><a href="#" class="block hover:text-yellow-300">Classes</a></li>
+        <li><a href="#" class="block hover:text-yellow-300">Level</a></li>
+      </ul>
+    </div>
+  </nav>
+ 
+  <div class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+  
+    <div class="bg-green-500 text-white text-center p-6 rounded-lg shadow-md">
+      <h3 class="text-lg font-semibold">Total</h3>
+      <p class="text-3xl font-bold mt-2">100</p>
+    </div>
+
+   
+    <div class="bg-yellow-400 text-gray-800 text-center p-6 rounded-lg shadow-md">
+      <h3 class="text-lg font-semibold">Present</h3>
+      <p class="text-3xl font-bold mt-2">80</p>
+    </div>
+
+    
+    <div class="bg-red-500 text-white text-center p-6 rounded-lg shadow-md">
+      <h3 class="text-lg font-semibold">Absent</h3>
+      <p class="text-3xl font-bold mt-2">20</p>
+    </div>
+ 
+    <div class="bg-sky-500 text-white text-center p-6 rounded-lg shadow-md">
+      <h3 class="text-lg font-semibold">Overall %</h3>
+      <p class="text-3xl font-bold mt-2">80%</p>
+    </div>
+  </div>
+ 
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>

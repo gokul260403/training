@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+   
+    <div class="calculator">
+         <h1>CALCULATOR</h1>
+        <input type="text" class="display" id="display" disabled>
+        <div class="buttons">
+            <button  id="clear">C</button>
+            <button onclick="appendValue(this)">7</button>
+            <button onclick="appendValue(this)">8</button>
+            <button onclick="appendValue(this)">9</button>
+            <button onclick="appendValue(this)">+</button>
+            <button onclick="appendValue(this)">4</button>
+            <button onclick="appendValue(this)">5</button>
+            <button onclick="appendValue(this)">6</button>
+            <button onclick="appendValue(this)">-</button>
+            <button onclick="appendValue(this)">1</button>
+            <button onclick="appendValue(this)">2</button>
+            <button onclick="appendValue(this)">3</button>
+            <button onclick="appendValue(this)">*</button>
+            <button onclick="appendValue(this)">0</button>
+            <button onclick="appendValue(this)">.</button>
+            <button onclick="calculateResult()">=</button>
+            <button onclick="appendValue(this)">/</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
